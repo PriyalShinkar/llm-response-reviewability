@@ -1,0 +1,7 @@
+﻿MODEL VERSION HISTORY
+{'prompt': 'PILOT_PROMPT_A', 'version_id': 'ce121a42-5559-4cf7-802d-eba8b04e2d5c', 'model_id': 'reviewability-test-model', 'created_at': 1798537240}
+{'prompt': 'PILOT_PROMPT_B', 'version_id': 'a40c94f8-5f26-4430-bfee-7ba7c422b7bb', 'model_id': 'reviewability-test-model', 'created_at': 1798537717}
+
+RESPONSE RECORDS
+{'response': 'chatcmpl-667f64b09b4a', 'model_id': 'reviewability-test-model', 'created_at': 1798537331, 'direct_version_reference': []}
+{'response': 'chatcmpl-17e2f7f1a7dc', 'model_id': 'reviewability-test-model', 'created_at': 1798537729, 'direct_version_reference': []}

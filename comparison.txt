@@ -1,0 +1,33 @@
+﻿
+===== baseline.db =====
+
+Prompt A:
+  model.params: 1 matching row(s)
+  model_history.snapshot: 1 matching row(s)
+
+Prompt B:
+  Not found in searchable database fields
+
+First response:
+  chat_message.content: 1 matching row(s)
+  chat_message.output: 1 matching row(s)
+
+Second response:
+  Not found in searchable database fields
+
+===== after.db =====
+
+Prompt A:
+  model_history.snapshot: 1 matching row(s)
+
+Prompt B:
+  model.params: 1 matching row(s)
+  model_history.snapshot: 1 matching row(s)
+
+First response:
+  chat_message.content: 1 matching row(s)
+  chat_message.output: 1 matching row(s)
+
+Second response:
+  chat_message.content: 1 matching row(s)
+  chat_message.output: 1 matching row(s)
